@@ -4,8 +4,8 @@
 Write-Host "Updating sound files list in yaniv.html..." -ForegroundColor Cyan
 Write-Host ""
 
-$htmlFile = "yaniv.html"
-$soundsDir = "sounds"
+$htmlFile = Join-Path $PSScriptRoot "yaniv.html"
+$soundsDir = Join-Path $PSScriptRoot "sounds"
 
 # Check if sounds directory exists
 if (-not (Test-Path $soundsDir)) {
@@ -53,14 +53,14 @@ $newArray += "`n                ];"
 
 # Read the HTML content
 Write-Host "Creating updated HTML file..." -ForegroundColor Cyan
-$content = Get-Content $htmlFile -Raw
+$content = Get-Content $htmlFile -Raw -Encoding UTF8
 
 # Replace the soundFiles array in the HTML
 $pattern = '(?s)(\s*soundFiles = \[).*?(\];)'
 $newContent = $content -replace $pattern, $newArray
 
 # Write back to file
-Set-Content $htmlFile -Value $newContent -NoNewline
+Set-Content $htmlFile -Value $newContent -NoNewline -Encoding UTF8
 
 Write-Host ""
 Write-Host "Success! yaniv.html has been updated with $count sound files." -ForegroundColor Green
