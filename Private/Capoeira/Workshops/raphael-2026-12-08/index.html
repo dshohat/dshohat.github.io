@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="כיתת אמן במוזיקליות בקפוארה עם מסטרה רפאל דה לימה, 8 בדצמבר 2026. הקלטה ותמלול בעברית ובפורטוגזית.">
+    <title>מסטרה רפאל דה לימה | סדנאות קפוארה</title>
+    <link rel="icon" type="image/svg+xml" href="../../../favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../style.css">
+    <script src="../../workshop.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#chapter-title">לתמלול</a>
+    <header class="site-header">
+        <nav class="site-nav" aria-label="ניווט ראשי">
+            <a class="brand" href="../../index.html">קפוארה <span lang="pt-BR">CAPOEIRA</span></a>
+            <a class="back-link" href="../../index.html">כל הסדנאות <span aria-hidden="true">←</span></a>
+        </nav>
+    </header>
+    <main class="workshop-page">
+        <section class="workshop-heading" aria-labelledby="workshop-title">
+            <p class="eyebrow">סדנאות / כיתת אמן במוזיקה למתקדמים</p>
+            <h1 id="workshop-title">מסטרה רפאל דה לימה</h1>
+            <p class="workshop-subtitle" lang="pt-BR" dir="ltr">Mestre Raphael de Lima</p>
+            <div class="event-meta">
+                <time datetime="2026-12-08T19:30">8 בדצמבר 2026 · יום שלישי · 19:30</time>
+                <span>הקלטה <bdi>74:22</bdi></span>
+                <span>עברית ופורטוגזית</span>
+            </div>
+        </section>
+
+        <details class="recording-panel" open>
+            <summary><svg aria-hidden="true"><use href="../../icons.svg#headphones"></use></svg> הקלטת הסדנה <span class="summary-note"><bdi>74:22</bdi> · MP3</span></summary>
+            <div class="recording-content">
+                <audio id="workshop-audio" controls preload="none" src="recording.mp3"></audio>
+                <div class="playback-options">
+                    <label class="checkbox-label"><input type="checkbox" id="follow-audio" checked> מעבר פרקים עם השמע</label>
+                </div>
+                <p id="audio-status" class="audio-status" role="status" aria-live="polite"></p>
+                <p id="now-playing" class="now-playing" hidden></p>
+            </div>
+        </details>
+
+        <div id="loading" class="loading" role="status">טוען את התמלול…</div>
+        <section id="reader-controls" class="reader-controls" aria-label="סינון התמלול" hidden>
+            <div class="overview-heading"><h2>מפת הסדנה</h2><div class="timeline-legend"><span class="talk-dot">הסבר ושיחה</span><span class="music-dot">נגינה ושירה</span></div><span class="muted">זמנים משוערים ±2–5 שניות</span></div>
+            <div id="timeline" class="timeline" dir="ltr" role="group" aria-label="ציר זמן לפי פרקים"></div>
+            <div class="timeline-scale" dir="ltr"><span>00:00</span><span>74:22</span></div>
+            <div class="filter-bar">
+                <label class="search-field"><svg aria-hidden="true"><use href="../../icons.svg#search"></use></svg><input type="search" id="search" placeholder="חיפוש בתמלול…" aria-label="חיפוש בתמלול" autocomplete="off"></label>
+                <label class="select-field">דובר<select id="speaker"><option value="all">כל הדוברים</option><option value="rafael">רפאל</option><option value="idan">עידן</option><option value="part">משתתפים</option><option value="unk">לא מזוהה</option></select></label>
+                <label class="select-field">תצוגה<select id="language"><option value="hebrew">עברית</option><option value="bilingual">מקור + תרגום</option><option value="original">מקור בלבד</option></select></label>
+            </div>
+        </section>
+
+        <div id="reader" class="reader-layout" hidden>
+            <aside class="chapters-sidebar">
+                <details class="chapters-disclosure" open>
+                    <summary>פרקי הסדנה <span id="result-count" aria-live="polite"></span></summary>
+                    <fieldset class="segmented-control"><legend class="sr-only">סוג פרק</legend><label><input type="radio" name="kind" value="all" checked><span>הכול</span></label><label><input type="radio" name="kind" value="talk"><span>שיחה</span></label><label><input type="radio" name="kind" value="music"><span>נגינה</span></label></fieldset>
+                    <label class="checkbox-label saved-filter"><input type="checkbox" id="saved-only"> פרקים שמורים בלבד</label>
+                    <nav id="chapter-list" class="chapter-list" aria-label="פרקי הסדנה"></nav>
+                    <p id="empty-list" class="empty-state" hidden>אין פרקים התואמים לסינון.</p>
+                </details>
+            </aside>
+            <section class="chapter-content" aria-labelledby="chapter-title">
+                <div class="chapter-topline"><span id="chapter-number" class="eyebrow"></span><span id="chapter-kind" class="kind-badge"></span><span id="chapter-range" class="range" dir="ltr"></span></div>
+                <h2 id="chapter-title" tabindex="-1"></h2>
+                <div class="chapter-actions">
+                    <button id="chapter-start" class="button small" type="button" title="ניגון מתחילת הפרק"><svg aria-hidden="true"><use href="../../icons.svg#play"></use></svg><span>ניגון הפרק</span></button>
+                    <button id="bookmark" type="button" class="icon-button" aria-pressed="false" aria-label="שמירת הפרק" title="שמירת הפרק"><svg aria-hidden="true"><use href="../../icons.svg#bookmark"></use></svg></button>
+                    <button id="copy-link" type="button" class="icon-button" aria-label="העתקת קישור לפרק" title="העתקת קישור לפרק"><svg aria-hidden="true"><use href="../../icons.svg#link"></use></svg></button>
+                    <div class="chapter-pagination"><button id="previous" type="button" class="icon-button" aria-label="הפרק הקודם" title="הפרק הקודם"><svg aria-hidden="true"><use href="../../icons.svg#arrow-right"></use></svg></button><button id="next" type="button" class="icon-button" aria-label="הפרק הבא" title="הפרק הבא"><svg aria-hidden="true"><use href="../../icons.svg#arrow-left"></use></svg></button></div>
+                </div>
+                <p id="status" class="status" role="status" aria-live="polite"></p>
+                <p id="chapter-filter-note" class="filter-note" hidden>הפרק הפתוח אינו תואם לסינון הנוכחי.</p>
+                <div id="music-section" class="music-section" hidden><svg aria-hidden="true"><use href="../../icons.svg#music"></use></svg><div><h3>קטע נגינה ושירה</h3><p>במקור אין תמלול מלא של הנגינה. הנחיות שנכללו בתמלול מופיעות למטה.</p></div></div>
+                <p id="empty-transcript" class="empty-state" hidden>אין בפרק שורות של הדובר שנבחר.</p>
+                <div id="transcript" class="transcript" data-language="hebrew"></div>
+            </section>
+        </div>
+        <details class="source-notes"><summary>על התמלול והדיוק</summary><p id="source-notes">התמלול והתרגום מוצגים כפי שנמסרו. זיהוי הדוברים והזמנים משוערים ולא אומתו מחדש מול ההקלטה.</p><p>התוכן מוצג כפי שנמסר, ללא אימות מחודש מול ההקלטה.</p></details>
+        <footer class="page-footer"><a href="transcript.html" target="_blank" rel="noopener">התמלול המקורי המלא</a><a href="../../index.html">כל הסדנאות</a><span>Drory Shohat</span></footer>
+        <noscript><p class="empty-state">הצפייה האינטראקטיבית דורשת JavaScript. <a href="transcript.html">לקריאת התמלול המלא</a>.</p></noscript>
+    </main>
+</body>
+</html>
