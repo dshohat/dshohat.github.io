@@ -1,6 +1,26 @@
 {
   "pages": [
     {
+      "id": "page-capoeira",
+      "title": "קפוארה - סדנאות",
+      "titleEnglish": "Capoeira Workshops",
+      "url": "/Private/Capoeira/index.html",
+      "content": "קפוארה סדנאות מוזיקה מסורת ברימבאו בטריה רודה Capoeira Workshops music berimbau bateria roda Raphael Rafael de Lima",
+      "type": "project",
+      "section": "capoeira",
+      "tags": ["capoeira", "workshops", "music", "קפוארה", "סדנאות"]
+    },
+    {
+      "id": "workshop-raphael-2026-12-08",
+      "title": "כיתת אמן עם מסטרה רפאל דה לימה",
+      "titleEnglish": "Mestre Raphael de Lima Master Class - 8 December 2026",
+      "url": "/Private/Capoeira/Workshops/raphael-2026-12-08/index.html",
+      "content": "מסטרה רפאל דה לימה 8.12.2026 סדנת מוזיקה למתקדמים תמלול הקלטה עברית פורטוגזית עידן בסיס ברימבאו תפקידי כלים בבטריה גונגה מדיו ויולה שירה מקצב קורידו מסטרה אנניאס Mestre Raphael Rafael de Lima master class December 8 2026 musicality berimbau capoeira workshop transcript recording Hebrew Portuguese",
+      "type": "project",
+      "section": "capoeira",
+      "tags": ["capoeira", "workshop", "Raphael", "רפאל", "מוזיקה", "תמלול"]
+    },
+    {
       "id": "game-independence-trivia",
       "title": "טריוויית יום העצמאות",
       "titleEnglish": "Independence Day Trivia",
