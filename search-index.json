@@ -2,13 +2,23 @@
   "pages": [
     {
       "id": "page-capoeira",
-      "title": "קפוארה - סדנאות",
-      "titleEnglish": "Capoeira Workshops",
+      "title": "קפוארה - סדנאות ופרויקטים",
+      "titleEnglish": "Capoeira Workshops and Projects",
       "url": "/Private/Capoeira/index.html",
-      "content": "קפוארה סדנאות מוזיקה מסורת ברימבאו בטריה רודה Capoeira Workshops music berimbau bateria roda Raphael Rafael de Lima",
+      "content": "קפוארה סדנאות מוזיקה מסורת ברימבאו בטריה רודה יניב לוח צלילים קטעי קול Capoeira Workshops projects music berimbau bateria roda Raphael Rafael de Lima Yaniv soundboard sound clips",
       "type": "project",
       "section": "capoeira",
-      "tags": ["capoeira", "workshops", "music", "קפוארה", "סדנאות"]
+      "tags": ["capoeira", "workshops", "music", "soundboard", "Yaniv", "קפוארה", "סדנאות", "יניב"]
+    },
+    {
+      "id": "page-yaniv",
+      "title": "יניב - לוח צלילים",
+      "titleEnglish": "Yaniv Soundboard",
+      "url": "/Private/Capoeira/Yaniv/yaniv.html",
+      "content": "יניב קפוארה לוח צלילים קטעי קול 18 צלילים אקראיים Yaniv Capoeira soundboard random sound clips audio",
+      "type": "project",
+      "section": "capoeira",
+      "tags": ["capoeira", "Yaniv", "soundboard", "audio", "קפוארה", "יניב", "צלילים"]
     },
     {
       "id": "workshop-raphael-2026-12-08",
